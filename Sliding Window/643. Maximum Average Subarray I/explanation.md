@@ -36,4 +36,4 @@ Return max_sum / k = 51 / 4 = 12.75.
 - Negative numbers: `[-1, -2, -3]`, `k=2`, the sliding window correctly handles negative sums.
 - k = 1: `[1, 2, 3]`, `k=1`, the window just slides one by one, finding the max single element.
 # 7. Attempts and Mistakes
-- **Mistakes:** When I first looked at this problem, my instinct was to use nested loops to calculate the sum of every subarray from scratch. While this logic is correct, it resulted in an `O(n * k)` time complexity, which is too slow and produced TLE.
+- **Mistakes:** When I first looked at this problem, my instinct was to use nested loops to calculate the sum of every subarray from scratch. While this logic is correct, it resulted in an `O(n * k)` time complexity, which is too slow and produced TLE. I attached the brute-force solution, though.
