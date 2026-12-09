@@ -1,4 +1,4 @@
-## 605. Can Place Flowers
+# 605. Can Place Flowers
 - Difficulty: Easy
 - Topic: Array, Greedy
 # 1. Problem in My Own Words
