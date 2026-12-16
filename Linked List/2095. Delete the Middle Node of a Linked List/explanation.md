@@ -36,4 +36,4 @@
 - Three node list: `[1, 2, 3]`, middle is 2, return `[1, 3]`.
 
 ## 7. Attempts and Mistakes
-- When I first looked at this problem, my instinct was to convert the linked list into an array, delete the middle element, and rebuild the links. While this works, it uses `O(n)` extra space.
+- I started fast at head instead of head.next.next. If fast starts at head, slow will land exactly ON the middle node rather than BEFORE it, and you won't be able to delete it without a previous pointer. Starting fast two steps ahead ensures slow stops one step before the middle.
