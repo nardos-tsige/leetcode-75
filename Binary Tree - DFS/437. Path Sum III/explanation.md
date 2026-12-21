@@ -8,7 +8,7 @@
 ## 2. Key Idea / Pattern
 Optimized: Prefix Sum + Hash Map (DFS)
 
-- As we traverse down a path, we keep a running prefix sum and a dictionary that records how many times each prefix sum has appeared on the current path. For a path ending at the current node to sum to targetSum, there must be an earlier prefix sum equal to (curr_sum - targetSum). We look that up in O(1) time.
+- As we traverse down a path, we keep a running prefix sum and a dictionary that records how many times each prefix sum has appeared on the current path. For a path ending at the current node to sum to targetSum, there must be an earlier prefix sum equal to (`curr_sum - targetSum`). We look that up in `O(1)` time.
 
 ## 3. Step-by-Step Approach
 1, Initialize a dictionary prefix_counts with {0: 1} (representing the empty prefix before root).
@@ -40,4 +40,4 @@ Optimized: Prefix Sum + Hash Map (DFS)
 - Paths starting at non-root nodes: handled because we look up curr_sum - targetSum against all earlier prefixes on the path.
 
 ## 7. Attempts and Mistakes
-- When I first looked at this problem, my instinct was to run a new DFS from every node to check all paths starting there, which takes O(n²) time. I attached the brute-force solution to this folder, if you're interested in checking in. But to fix this, I used the prefix sum + hash map technique to solve it in a single `O(n)` pass. A common mistake is forgetting to decrement/remove the prefix sum from the dictionary during backtracking after finishing a subtree, which pollutes the counts for sibling branches.
+- When I first looked at this problem, my instinct was to run a new DFS from every node to check all paths starting there, which takes `O(n²)` time. I attached the brute-force solution to this folder, if you're interested in checking in. But to fix this, I used the prefix sum + hash map technique to solve it in a single `O(n)` pass. A common mistake is forgetting to decrement/remove the prefix sum from the dictionary during backtracking after finishing a subtree, which pollutes the counts for sibling branches.
