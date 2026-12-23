@@ -5,10 +5,10 @@
 ## 1. Problem in My Own Words
 - We are given a binary tree. We need to imagine standing on the right side of it and return the values of the nodes visible from top to bottom. This is equivalent to finding the rightmost node at every level of the tree.
 
-2. Key Idea / Pattern
-Optimized: BFS (Level-Order Traversal)
+## 2. Key Idea / Pattern
+- Optimized: BFS (Level-Order Traversal)
 
-We can traverse the tree level by level using a queue. For each level, we process all nodes currently in the queue, pushing their left and right children for the next level. The last node we process at any level is guaranteed to be the rightmost node, so we record its value.
+- We can traverse the tree level by level using a queue. For each level, we process all nodes currently in the queue, pushing their left and right children for the next level. The last node we process at any level is guaranteed to be the rightmost node, so we record its value.
 
 ## 3. Step-by-Step Approach
 1, If root is None, return an empty list.
@@ -36,5 +36,5 @@ We can traverse the tree level by level using a queue. For each level, we proces
 - Skewed tree(left or right): queue size is always 1, processes one node per level, returns all nodes on that path.
 - Tree with varying depths: levels with fewer nodes still correctly pick their single/rightmost node.
 
-**7. Attempts and Mistakes**
+## 7. Attempts and Mistakes
 - When I first looked at this problem, I wrote a BFS that stored an entire list of values for every level and then took `level[-1]` at the end. While this works in `O(n)` time, it wastes memory storing nodes we don't need. To optimize, I simply track the last node popped during the level loop instead of storing the whole level. Another common mistake is using queue.pop(0) on a standard Python list, which is `O(n)` per pop and can cause a Time Limit Exceeded error on wide trees; using a deque or an index-based approach avoids this `O(n²)` slowdown.
