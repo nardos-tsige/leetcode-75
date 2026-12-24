@@ -4,7 +4,7 @@
 ## 1. Problem in My Own Words
 - We need to implement a RecentCounter class. Each time `ping(t)` is called with an increasing timestamp t, we record it and return how many requests occurred in the time range `[t - 3000, t]`.
 
-**2. Key Idea / Pattern**
+## 2. Key Idea / Pattern
 Optimized: Queue
 
 - Because timestamps arrive in strictly increasing order, expired requests always expire from oldest to newest (FIFO). We can maintain a queue of active timestamps: append the new timestamp, pop all timestamps from the front that are less than t - 3000, and return the queue's length.
@@ -34,4 +34,4 @@ Optimized: Queue
 - Exact boundary t - 3000: problem says inclusive `[t - 3000, t]`, so we only pop when < t - 3000, not <=.
 
 ## 7. Attempts and Mistakes
-- When I first looked at this problem, my instinct was to store all timestamps in a list and count valid ones with a loop on every ping, which is `O(n²)` total. To fix this, I used a deque to slide the window in `O(1)` amortized time.
+- When I first looked at this problem, my instinct was to store all timestamps in a list and count valid ones with a loop on every ping, which is `O(n²)` total. To fix this, I used a deque to slide the window in `O(1)` amortized time. I attached the code, though.
