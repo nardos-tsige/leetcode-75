@@ -1,6 +1,6 @@
 # 136. Single Number
 - Difficulty: Easy
-- Topic: Array, Bit Manipulation
+- Topic: Bit Manipulation
 
 ## 1. Problem in My Own Words
 - We are given a non-empty array of integers, `nums` where every element appears twice except for one element which appears only once. We need to find and return that single element in O(n) time and O(1) extra space.
