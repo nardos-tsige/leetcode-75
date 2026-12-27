@@ -1,14 +1,9 @@
-class Solution {
-public:
-    int singleNumber(vector<int>& nums) {
-        unordered_set<int> seen;
-        for (int x : nums) {
-            if (seen.count(x)) {
-                seen.erase(x);
-            } else {
-                seen.insert(x);
-            }
-        }
-        return *seen.begin();
-    }
-};
+class Solution:
+    def singleNumber(self, nums: list[int]) -> int:
+        seen = set()
+        for x in nums:
+            if x in seen:
+                seen.remove(x)
+            else:
+                seen.add(x)
+        return seen.pop()
