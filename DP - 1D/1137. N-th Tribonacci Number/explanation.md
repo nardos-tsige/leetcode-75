@@ -35,4 +35,5 @@
 - Large n (e.g., 37): fits in 32-bit integer as guaranteed by LeetCode.
 
 ## 7. Attempts and Mistakes
+- When I first looked at this problem, my instinct was to write plain recursion matching the formula, which takes `O(3^n)` time and causes a Time Limit Exceeded error. I attached the code though.
 - I made a mistake updating a, b, c sequentially instead of simultaneously(tuple unpacking in Python), which overwrites values before they are used.
