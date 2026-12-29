@@ -3,7 +3,7 @@
 - Topic: Monotonic Stack
 
 ## 1. Problem in My Own Words
-- We are given an array of daily temperatures, `temperatures`. For each day, we need to find how many days we must wait until a strictly warmer day occurs in the future. If no such day exists, we just simply return 0.
+- We are given a list of daily temperatures, `temperatures`. For each day, we must wait until a warmer temperature occurs. If there's no warmer temperature in the future, we just simply return 0. 
 
 ## 2. Key Idea / Pattern
 Optimized: Monotonic Decreasing Stack
